@@ -1,0 +1,6 @@
+
+Challenge Description
+
+Sometimes what's at the end of the file is just the beginning of the trap. The adversaries love to use polyglots to confuse automated carvers. They left a flag hanging off the edge, but we know it's a decoy. You'll have to dig deeper into the structure to parse the unknown.
+
+Flag Format: MythX{...}

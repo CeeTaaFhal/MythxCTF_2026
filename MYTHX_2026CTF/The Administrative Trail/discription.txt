@@ -1,0 +1,7 @@
+During a routine walk across a campus, an old building comes into view. Near its entrance, a foundation stone reveals a name along with a department. Further investigation uncovers a chain of connections extending beyond the campus. Tracing this path carefully leads to a high-ranking administrative position — the present Additional Chief Secretary.
+
+Challenge:
+Identify the official contact number of the current Additional Chief Secretary.
+
+Flag Format:
+MythX{XXXXXXXXXX}
